@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include <stdlib.h>
+#include <string.h>
+struct Patient
+{
+int id;
+char name[50];
+char status[30];
+struct Patient *next;
+};
+struct Patient *head = NULL;
+
+
+void addPatient()
+{
+struct Patient *newnode;
+newnode = (struct Patient *)malloc(sizeof(struct Patient));
+
+printf("Enter Patient ID: ");
+scanf("%d", &newnode->id);
+
